@@ -1,40 +1,101 @@
 # Cloud Computing Knowledge Base
 
-A personal, actively developing technical knowledge base documenting my journey into cloud computing concepts, architectures, and hands-on experiments.
+A personal, actively developing technical knowledge base documenting my journey into Cloud Computing concepts, architectures, and practical experiments.
 
-## Overview
+## Project Introduction & Purpose
 
-This repository captures structured notes, practical experiments, architectural diagrams, and summaries as I learn cloud computing. It serves as both a reference guide and a continuous learning record.
+This repository documents what I am learning about Cloud Computing from foundational theory to practical architecture. It serves as my personal learning record and technical reference, structured to grow incrementally as I study new chapters, concepts, and technologies.
 
-## Learning Sources
+## Learning Resources & References
 
-My study draws from several core materials:
-- Dr. Douglas E. Comer's *Cloud Computing: Concepts, Technology, & Architecture*
-- University lecture materials and academic course notes
-- Cloud provider documentation (AWS, Azure, Google Cloud)
-- Practical hands-on experiments and labs
+- **Primary Textbook:** *Cloud Computing: Concepts, Technology, & Architecture* by Dr. Douglas E. Comer
+- **Academic Sources:** University lecture notes and coursework
+- **Provider Documentation:** AWS, Azure, and Google Cloud technical documentation
 
-## Topics & Roadmap
+## Progress Overview
 
-- **Foundations**: Evolution of computing paradigms, virtualization vs. hardware, essential cloud characteristics.
-- **Service Models**: IaaS, PaaS, SaaS, and serverless compute.
-- **Deployment Models**: Public, private, hybrid, and multi-cloud strategies.
-- **Cloud Infrastructure & Architecture**: Data centers, resource pooling, elasticity, scalability, fault tolerance.
-- **Practical Labs**: Hands-on cloud deployments, containerization, Infrastructure as Code (IaC), and orchestration.
+Current coverage represents foundational principles and early chapters:
+- [x] Cloud fundamentals, motivations, demand types, and 5 essential characteristics
+- [x] Computing evolution, the Power Wall, multicore parallelism, clusters, load balancing, server racks, and data center economics
+- [x] Service models (IaaS, PaaS, SaaS), application stack layers, and the Shared Responsibility Model
+- [x] Deployment models (Public, Private, Hybrid, Multi-Cloud)
+- [x] Global infrastructure (Regions, Availability Zones, Edge Locations, selection factors)
+- [x] Basic compute building blocks and provider comparison (AWS, Azure, GCP)
+
+## Table of Contents
+
+### [01. Cloud Fundamentals](01-cloud-fundamentals/README.md)
+Core definitions, demand patterns, and the five essential characteristics.
+- [What I Think Cloud Computing Is](01-cloud-fundamentals/what-is-cloud-computing.md)
+- [Why Cloud? (Demand Models & Cost Efficiency)](01-cloud-fundamentals/why-cloud.md)
+- [The Five Essential Characteristics of Cloud Computing](01-cloud-fundamentals/essential-characteristics.md)
+
+### [02. Cloud Architecture](02-cloud-architecture/README.md)
+The technical and historical evolution from hardware constraints to modern centralized data centers.
+- [The History of Cloud Computing (Power Wall & Multicore)](02-cloud-architecture/history-of-cloud-computing.md)
+- [The Start of Cloud and Cluster Architecture](02-cloud-architecture/cluster-architecture.md)
+- [From Clusters to Websites and Load Balancing](02-cloud-architecture/load-balancing.md)
+- [Racks of Server Computers](02-cloud-architecture/server-racks.md)
+- [Economic Motivation for a Centralized Data Centre (OPEX / CAPEX)](02-cloud-architecture/economic-motivation-for-centralized-data-centres.md)
+
+### [03. Cloud Service Models](03-cloud-service-models/README.md)
+What you rent in the cloud, the technology stack layers, and ownership boundaries.
+- [IaaS, PaaS, and SaaS (Understanding the Stack)](03-cloud-service-models/iaas-paas-saas.md)
+- [The Shared Responsibility Model](03-cloud-service-models/shared-responsibility-model.md)
+
+### [04. Cloud Deployment Models](04-cloud-deployment-models/README.md)
+Where cloud resources run and who shares them.
+- [Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)](04-cloud-deployment-models/deployment-models.md)
+
+### [05. Global Cloud Infrastructure](05-global-cloud-infrastructure/README.md)
+Geographical distribution, reliability, and region selection criteria.
+- [Cloud Regions](05-global-cloud-infrastructure/regions.md)
+- [Availability Zones (AZs) & High Availability](05-global-cloud-infrastructure/availability-zones.md)
+- [Edge Locations & CDNs](05-global-cloud-infrastructure/edge-locations.md)
+- [Choosing a Region & Key Terminology](05-global-cloud-infrastructure/choosing-a-region.md)
+
+### [06. Compute and Storage](06-compute-and-storage/README.md)
+Core compute components and provider comparisons.
+- [Compute and Storage (Virtual Machines across AWS, Azure, GCP)](06-compute-and-storage/virtual-machines-and-compute.md)
+
+---
 
 ## Repository Structure
 
 ```text
 .
-├── LICENSE                     # License terms
-├── README.md                   # Repository overview and navigation
-├── notes/                      # Conceptual notes and chapter breakdowns
-│   └── cloud-computing-notes.md # Initial cloud foundations and notes
-├── practical-labs/             # Hands-on exercises and lab configurations
-├── diagrams/                   # Architecture charts and visual references
-└── references/                 # Reading lists, citations, and external resources
+├── 01-cloud-fundamentals/
+│   ├── README.md
+│   ├── what-is-cloud-computing.md
+│   ├── why-cloud.md
+│   └── essential-characteristics.md
+├── 02-cloud-architecture/
+│   ├── README.md
+│   ├── history-of-cloud-computing.md
+│   ├── cluster-architecture.md
+│   ├── load-balancing.md
+│   ├── server-racks.md
+│   └── economic-motivation-for-centralized-data-centres.md
+├── 03-cloud-service-models/
+│   ├── README.md
+│   ├── iaas-paas-saas.md
+│   └── shared-responsibility-model.md
+├── 04-cloud-deployment-models/
+│   ├── README.md
+│   └── deployment-models.md
+├── 05-global-cloud-infrastructure/
+│   ├── README.md
+│   ├── regions.md
+│   ├── availability-zones.md
+│   ├── edge-locations.md
+│   └── choosing-a-region.md
+├── 06-compute-and-storage/
+│   ├── README.md
+│   └── virtual-machines-and-compute.md
+├── diagrams/
+├── practical-labs/
+├── references/
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
-
-## Status
-
-This repository is actively maintained and updated as my studies progress.
