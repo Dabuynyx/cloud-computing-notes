@@ -8,6 +8,8 @@ Cloud computing changes how technology is obtained, used, and managed.
 
 ## The Six CAF Perspectives
 
+![Cloud Adoption Framework Perspectives and Capabilities](../diagrams/caf-perspectives.svg)
+
 The framework is organized into six perspectives:
 
 - **Business**

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="880" height="430" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="440" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Cloud Adoption Framework (CAF) — Perspectives &amp; Capabilities</text>
+
+  <!-- Business -->
+  <rect x="28" y="56" width="260" height="162" rx="8" fill="#ffffff" stroke="#334155"/>
+  <rect x="28" y="56" width="260" height="32" rx="8" fill="#334155"/>
+  <rect x="28" y="76" width="260" height="12" fill="#334155"/>
+  <text x="158" y="77" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">BUSINESS</text>
+  <text x="44" y="114" font-size="12" fill="#1e293b">• IT finance</text>
+  <text x="44" y="138" font-size="12" fill="#1e293b">• IT strategy</text>
+  <text x="44" y="162" font-size="12" fill="#1e293b">• Benefits realization</text>
+  <text x="44" y="186" font-size="12" fill="#1e293b">• Business risk management</text>
+
+  <!-- People -->
+  <rect x="310" y="56" width="260" height="162" rx="8" fill="#ffffff" stroke="#334155"/>
+  <rect x="310" y="56" width="260" height="32" rx="8" fill="#334155"/>
+  <rect x="310" y="76" width="260" height="12" fill="#334155"/>
+  <text x="440" y="77" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">PEOPLE</text>
+  <text x="326" y="112" font-size="12" fill="#1e293b">• Resource management</text>
+  <text x="326" y="134" font-size="12" fill="#1e293b">• Incentive management</text>
+  <text x="326" y="156" font-size="12" fill="#1e293b">• Career management</text>
+  <text x="326" y="178" font-size="12" fill="#1e293b">• Training management</text>
+  <text x="326" y="200" font-size="12" fill="#1e293b">• Organizational change mgmt</text>
+
+  <!-- Governance -->
+  <rect x="592" y="56" width="260" height="162" rx="8" fill="#ffffff" stroke="#334155"/>
+  <rect x="592" y="56" width="260" height="32" rx="8" fill="#334155"/>
+  <rect x="592" y="76" width="260" height="12" fill="#334155"/>
+  <text x="722" y="77" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">GOVERNANCE</text>
+  <text x="608" y="114" font-size="12" fill="#1e293b">• Portfolio management</text>
+  <text x="608" y="138" font-size="12" fill="#1e293b">• Program &amp; project management</text>
+  <text x="608" y="162" font-size="12" fill="#1e293b">• Business performance measurement</text>
+  <text x="608" y="186" font-size="12" fill="#1e293b">• License management</text>
+
+  <!-- Platform -->
+  <rect x="28" y="236" width="260" height="170" rx="8" fill="#ffffff" stroke="#d97706"/>
+  <rect x="28" y="236" width="260" height="32" rx="8" fill="#d97706"/>
+  <rect x="28" y="256" width="260" height="12" fill="#d97706"/>
+  <text x="158" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">PLATFORM</text>
+  <text x="44" y="288" font-size="12" fill="#1e293b">• Compute provisioning</text>
+  <text x="44" y="308" font-size="12" fill="#1e293b">• Network provisioning</text>
+  <text x="44" y="328" font-size="12" fill="#1e293b">• Storage provisioning</text>
+  <text x="44" y="348" font-size="12" fill="#1e293b">• Database provisioning</text>
+  <text x="44" y="368" font-size="12" fill="#1e293b">• Systems &amp; solution architecture</text>
+  <text x="44" y="388" font-size="12" fill="#1e293b">• Application development</text>
+
+  <!-- Security -->
+  <rect x="310" y="236" width="260" height="170" rx="8" fill="#ffffff" stroke="#d97706"/>
+  <rect x="310" y="236" width="260" height="32" rx="8" fill="#d97706"/>
+  <rect x="310" y="256" width="260" height="12" fill="#d97706"/>
+  <text x="440" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">SECURITY</text>
+  <text x="326" y="292" font-size="12" fill="#1e293b">• Identity &amp; access management</text>
+  <text x="326" y="314" font-size="12" fill="#1e293b">• Detective control</text>
+  <text x="326" y="336" font-size="12" fill="#1e293b">• Infrastructure security</text>
+  <text x="326" y="358" font-size="12" fill="#1e293b">• Data protection</text>
+  <text x="326" y="380" font-size="12" fill="#1e293b">• Incident response</text>
+
+  <!-- Operations -->
+  <rect x="592" y="236" width="260" height="170" rx="8" fill="#ffffff" stroke="#d97706" stroke-dasharray="5,4"/>
+  <rect x="592" y="236" width="260" height="32" rx="8" fill="#d97706"/>
+  <rect x="592" y="256" width="260" height="12" fill="#d97706"/>
+  <text x="722" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">OPERATIONS</text>
+  <text x="722" y="324" text-anchor="middle" font-size="12" font-style="italic" fill="#64748b">Capabilities not yet added</text>
+  <text x="722" y="344" text-anchor="middle" font-size="11.5" font-style="italic" fill="#94a3b8">(not covered in current notes)</text>
+</svg>

@@ -17,6 +17,8 @@ Paying for what you use helps meet customer demand with quick solutions and lowe
 
 **Control spectrum:** `IaaS` (more control over IT resources) → `PaaS` → `SaaS` (less control over IT resources).
 
+![Cloud Service Models Control Spectrum](../diagrams/service-model-control-spectrum.svg)
+
 ## Three Deployment Types
 
 - **Cloud:** Fully deployed in the cloud ("all in"). Applications are either created directly in the cloud or migrated from an existing infrastructure.

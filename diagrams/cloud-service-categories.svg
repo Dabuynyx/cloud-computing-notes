@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="880" height="340" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="440" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Categories of Cloud Services</text>
+
+  <!-- Row 1 -->
+  <rect x="28"  y="56" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="93"  y="87" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Analytics</text>
+  <rect x="168" y="56" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="233" y="80" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Application</text><text x="233" y="96" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Integration</text>
+  <rect x="308" y="56" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="373" y="87" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">AR and VR</text>
+  <rect x="448" y="56" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="513" y="87" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Blockchain</text>
+  <rect x="588" y="56" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="653" y="80" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Business</text><text x="653" y="96" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Applications</text>
+  <rect x="728" y="56" width="130" height="54" rx="8" fill="#eff6ff" stroke="#3b82f6"/><text x="793" y="87" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">Compute</text>
+
+  <!-- Row 2 -->
+  <rect x="28"  y="122" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="93"  y="146" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Cost</text><text x="93"  y="162" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Management</text>
+  <rect x="168" y="122" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="233" y="146" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Customer</text><text x="233" y="162" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Engagement</text>
+  <rect x="308" y="122" width="130" height="54" rx="8" fill="#eff6ff" stroke="#3b82f6"/><text x="373" y="153" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">Database</text>
+  <rect x="448" y="122" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="513" y="153" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Developer Tools</text>
+  <rect x="588" y="122" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="653" y="146" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">End User</text><text x="653" y="162" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Computing</text>
+  <rect x="728" y="122" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="793" y="153" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Game Tech</text>
+
+  <!-- Row 3 -->
+  <rect x="28"  y="188" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="93"  y="212" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Internet</text><text x="93"  y="228" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">of Things</text>
+  <rect x="168" y="188" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="233" y="212" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Machine</text><text x="233" y="228" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Learning</text>
+  <rect x="308" y="188" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="373" y="212" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Management &amp;</text><text x="373" y="228" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Governance</text>
+  <rect x="448" y="188" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="513" y="219" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Media Services</text>
+  <rect x="588" y="188" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="653" y="212" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Migration &amp;</text><text x="653" y="228" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Transfer</text>
+  <rect x="728" y="188" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="793" y="219" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Mobile</text>
+
+  <!-- Row 4 -->
+  <rect x="28"  y="254" width="130" height="54" rx="8" fill="#eff6ff" stroke="#3b82f6"/><text x="93"  y="278" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">Networking &amp;</text><text x="93"  y="294" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">Content Delivery</text>
+  <rect x="168" y="254" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="233" y="285" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Robotics</text>
+  <rect x="308" y="254" width="130" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/><text x="373" y="285" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">Satellite</text>
+  <rect x="448" y="254" width="130" height="54" rx="8" fill="#eff6ff" stroke="#3b82f6"/><text x="513" y="278" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">Security, Identity</text><text x="513" y="294" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">&amp; Compliance</text>
+  <rect x="588" y="254" width="130" height="54" rx="8" fill="#eff6ff" stroke="#3b82f6"/><text x="653" y="285" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">Storage</text>
+
+  <text x="440" y="328" text-anchor="middle" font-size="11" fill="#64748b">Highlighted boxes indicate core foundational categories</text>
+</svg>

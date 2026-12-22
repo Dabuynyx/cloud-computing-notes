@@ -6,6 +6,8 @@ A cloud platform is a secure platform that offers a broad set of global cloud-ba
 
 ## Categories of Cloud Services
 
+![Categories of Cloud Services](../diagrams/cloud-service-categories.svg)
+
 From the course overview, cloud services are grouped into broad categories:
 
 - Analytics
