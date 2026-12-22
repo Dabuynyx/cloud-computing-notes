@@ -10,6 +10,7 @@ Thumbs.db
 # Editor & IDE artifacts
 .vscode/
 .idea/
+.obsidian/
 *.swp
 *.swo
 *~
