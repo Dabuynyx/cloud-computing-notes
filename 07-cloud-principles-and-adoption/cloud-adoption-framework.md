@@ -55,6 +55,15 @@ The framework is organized into six perspectives:
 - Data protection
 - Incident response
 
+### Operations
+- Service monitoring
+- Application performance monitoring
+- Resource inventory management
+- Release / change management
+- Reporting and analytics
+- Business continuity / disaster recovery
+- IT service catalog
+
 ---
 **Related Topics:**
 - [Cloud Computing Principles and Advantages](cloud-principles-and-advantages.md)

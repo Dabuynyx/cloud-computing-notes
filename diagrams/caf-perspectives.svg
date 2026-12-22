@@ -57,10 +57,15 @@
   <text x="326" y="380" font-size="12" fill="#1e293b">• Incident response</text>
 
   <!-- Operations -->
-  <rect x="592" y="236" width="260" height="170" rx="8" fill="#ffffff" stroke="#d97706" stroke-dasharray="5,4"/>
+  <rect x="592" y="236" width="260" height="170" rx="8" fill="#ffffff" stroke="#d97706"/>
   <rect x="592" y="236" width="260" height="32" rx="8" fill="#d97706"/>
   <rect x="592" y="256" width="260" height="12" fill="#d97706"/>
   <text x="722" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">OPERATIONS</text>
-  <text x="722" y="324" text-anchor="middle" font-size="12" font-style="italic" fill="#64748b">Capabilities not yet added</text>
-  <text x="722" y="344" text-anchor="middle" font-size="11.5" font-style="italic" fill="#94a3b8">(not covered in current notes)</text>
+  <text x="608" y="284" font-size="11.5" fill="#1e293b">• Service monitoring</text>
+  <text x="608" y="302" font-size="11.5" fill="#1e293b">• App performance monitoring</text>
+  <text x="608" y="320" font-size="11.5" fill="#1e293b">• Resource inventory mgmt</text>
+  <text x="608" y="338" font-size="11.5" fill="#1e293b">• Release / change management</text>
+  <text x="608" y="356" font-size="11.5" fill="#1e293b">• Reporting and analytics</text>
+  <text x="608" y="374" font-size="11.5" fill="#1e293b">• Business continuity / DR</text>
+  <text x="608" y="392" font-size="11.5" fill="#1e293b">• IT service catalog</text>
 </svg>
