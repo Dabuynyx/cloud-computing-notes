@@ -111,3 +111,7 @@ Infrastructure as software, advantages of cloud computing, web services, service
 ├── LICENSE
 └── README.md
 ```
+
+---
+
+<sub>Track my journey with cloud computing — updated as I go.</sub>
