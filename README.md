@@ -21,6 +21,7 @@ Current coverage represents foundational principles and early chapters:
 - [x] Deployment models (Public, Private, Hybrid, Multi-Cloud)
 - [x] Global infrastructure (Regions, Availability Zones, Edge Locations, selection factors)
 - [x] Basic compute building blocks and provider comparison (AWS, Azure, GCP)
+- [x] Cloud computing principles, six advantages, variable workloads, web services, service categories, and the Cloud Adoption Framework (CAF)
 
 ## Table of Contents
 
@@ -58,6 +59,12 @@ Geographical distribution, reliability, and region selection criteria.
 Core compute components and provider comparisons.
 - [Compute and Storage (Virtual Machines across AWS, Azure, GCP)](06-compute-and-storage/virtual-machines-and-compute.md)
 
+### [07. Cloud Principles and Adoption](07-cloud-principles-and-adoption/README.md)
+Infrastructure as software, advantages of cloud computing, web services, service categories, and the Cloud Adoption Framework.
+- [Cloud Computing Principles and Advantages](07-cloud-principles-and-adoption/cloud-principles-and-advantages.md)
+- [Web Services and Cloud Services](07-cloud-principles-and-adoption/web-services-and-cloud-services.md)
+- [Cloud Adoption Framework (CAF)](07-cloud-principles-and-adoption/cloud-adoption-framework.md)
+
 ---
 
 ## Repository Structure
@@ -92,6 +99,11 @@ Core compute components and provider comparisons.
 ├── 06-compute-and-storage/
 │   ├── README.md
 │   └── virtual-machines-and-compute.md
+├── 07-cloud-principles-and-adoption/
+│   ├── README.md
+│   ├── cloud-principles-and-advantages.md
+│   ├── web-services-and-cloud-services.md
+│   └── cloud-adoption-framework.md
 ├── diagrams/
 ├── practical-labs/
 ├── references/
